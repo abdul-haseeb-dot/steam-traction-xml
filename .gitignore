@@ -1,2 +1,6 @@
-data/games.csv
-notebooks/.ipynb_checkpoints
+mlflow.db
+mlflow.db-*
+**/mlruns/
+.ipynb_checkpoints/
+artifacts/
+data/
