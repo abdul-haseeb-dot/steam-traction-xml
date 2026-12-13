@@ -2,6 +2,7 @@ mlflow.db
 mlflow.db-*
 **/mlruns/
 .ipynb_checkpoints/
+rmdir
 
 # Python caches / bytecode
 __pycache__/
@@ -40,3 +41,6 @@ Thumbs.db
 *.tmp
 *.swp
 *~
+
+# Dataset
+data/games.csv
