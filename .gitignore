@@ -2,5 +2,41 @@ mlflow.db
 mlflow.db-*
 **/mlruns/
 .ipynb_checkpoints/
-artifacts/
-data/
+
+# Python caches / bytecode
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.virtual_documents/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local env / secrets
+.env
+*.log
+
+# Temp / scratch files
+*.tmp
+*.swp
+*~

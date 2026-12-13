@@ -1,24 +1,24 @@
 feature,value,SHAP,local rank,global rank,case,test_pos
 achievements,510.0,0.2607609909245307,1,3,clear_explanation,7488
 release year,2018.0,0.18401913544960943,2,1,clear_explanation,7488
-DLC count,1.0,0.06695072048176631,3,6,clear_explanation,7488
+DLC count,1.0,0.06695072048176633,3,6,clear_explanation,7488
 price,0.49,0.05664531318324601,4,4,clear_explanation,7488
 release month,4.0,0.025279492298360337,5,13,clear_explanation,7488
 number of supported languages,6.0,0.0237604194194918,6,2,clear_explanation,7488
 number of screenshots,5.0,0.021230226233143128,7,7,clear_explanation,7488
-number of developers,1.0,0.01878561624639339,8,12,clear_explanation,7488
-release year,2018.0,0.0956611369984949,1,1,confident_mistake,10302
+number of developers,1.0,0.018785616246393393,8,12,clear_explanation,7488
+release year,2018.0,0.09566113699849489,1,1,confident_mistake,10302
 price,4.99,-0.08321604810757374,2,4,confident_mistake,10302
 number of supported languages,1.0,-0.06988915672008653,3,2,confident_mistake,10302
-number of screenshots,5.0,-0.042496576381953546,4,7,confident_mistake,10302
+number of screenshots,5.0,-0.04249657638195355,4,7,confident_mistake,10302
 achievements,13.0,0.0405438867236127,5,3,confident_mistake,10302
 Mac,1.0,0.037990347101909544,6,16,confident_mistake,10302
 number of categories,8.0,-0.03623056224799756,7,18,confident_mistake,10302
 category: Single-player,0.0,0.03251127609900488,8,30,confident_mistake,10302
 price,10.79,0.06801239207909188,1,4,borderline,3115
 number of supported languages,1.0,-0.054154348147370704,2,2,borderline,3115
-achievements,11.0,0.050012473634611386,3,3,borderline,3115
-release year,2023.0,-0.043342607728934585,4,1,borderline,3115
+achievements,11.0,0.05001247363461139,3,3,borderline,3115
+release year,2023.0,-0.04334260772893458,4,1,borderline,3115
 category: Co-op,1.0,0.04263174335530534,5,24,borderline,3115
 genre: Casual,0.0,0.036007000314054016,6,5,borderline,3115
 number of full-audio languages,1.0,0.03507897137954151,7,14,borderline,3115

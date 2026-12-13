@@ -1,0 +1,6 @@
+# Extra packages for re-running notebooks 1-4 (on top of requirements.txt).
+-r requirements.txt
+jupyter
+seaborn
+# TODO: pin the MLflow version used for Notebook 3 (run `pip show mlflow` in that environment)
+mlflow

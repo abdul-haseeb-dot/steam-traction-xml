@@ -1,0 +1,14 @@
+# App + Notebook 4 dependencies (tested together on Python 3.13).
+# scikit-learn must stay at 1.8.0: the saved model and explainers were pickled with it.
+streamlit==1.68.0
+scikit-learn==1.8.0
+xgboost==3.4.1
+shap==0.54.1
+lime==0.2.0.1
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.2
+pyarrow==26.0.1
+joblib==1.6.0
+cloudpickle==3.1.2
