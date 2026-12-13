@@ -113,4 +113,3 @@ Full discussion: Notebook 4 and the project report.
 
 ## AI tools
 
-`<Declare AI tools used, as required by the brief.>`
